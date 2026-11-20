@@ -1,0 +1,156 @@
+# Migration Summary Report
+
+**Generated**: 2026-11-20 08:17:30
+
+---
+
+## 📊 Quick Summary
+
+| Metric | Value |
+|--------|-------|
+| **Migration Type** | [Migrate-to-Java-17] |
+| **Status** | ✅ COMPLETED |
+| **Duration** | ⏱️ 26 seconds |
+| **Files Modified** | 📝 117 |
+| **Total Changes** | 🔄 888 |
+| **Estimated Time Saved** | ⏰ 6 hours 20 minutes |
+| **Risk Level** | 🔴 HIGH |
+| **Recipe Categories** | 🏷️ 7 |
+
+## 1. Executive Summary
+
+Migration '[Migrate-to-Java-17]' completed successfully with 117 files modified and 888 total changes applied.
+
+## 2. Migration Details
+
+- **Migration Type**: [Migrate-to-Java-17]
+- **Job ID**: migration-job-35bafe31-ec76-4766-8ecd-75ec56c42e5e
+- **Status**: COMPLETED
+- **Start Time**: 2026-11-20 08:17:03
+- **End Time**: 2026-11-20 08:17:30
+- **Total Duration**: 26 seconds
+
+- **Git Repository**: https://github.com/CTSample/migrate-java8-to-17.git
+- **Source Branch**: main
+- **Result Branch**: mcp-migration
+
+## 3. Changes Overview
+
+- **Total Files Modified**: 117
+- **Total Changes Applied**: 888
+- **Estimated Manual Effort Saved**: 6 hours 20 minutes
+
+### 🔥 Top 10 Most Modified Files
+
+| Rank | File | Changes |
+|------|------|----------|
+| 1 | `src/main/java/recipe/usecases/AtomicDemo.java` | 42 |
+| 2 | `pom.xml` | 30 |
+| 3 | `src/main/java/lambdasinaction/chap5/BuildingStreams.java` | 15 |
+| 4 | `src/main/java/lambdasinaction/chap11/Util.java` | 10 |
+| 5 | `src/main/java/lambdasinaction/chap11/v1/Shop.java` | 7 |
+| 5 | `src/main/java/lambdasinaction/chap14/PatternMatching.java` | 7 |
+| 5 | `src/main/java/lambdasinaction/dsl/Grouping.java` | 7 |
+| 5 | `src/main/java/lambdasinaction/dsl/model/Stock.java` | 7 |
+| 5 | `src/main/java/lambdasinaction/chap11/Quote.java` | 7 |
+| 5 | `src/main/java/lambdasinaction/chap14/PersistentTrainJourney.java` | 7 |
+
+### 📋 Changes by Category
+
+| Category | Changes | Percentage |
+|----------|---------|------------|
+| Java Version Upgrades | 484 | 54.5% |
+| Other Improvements | 376 | 42.3% |
+| Concurrency API Updates | 14 | 1.6% |
+| Build Tool Updates | 8 | 0.9% |
+| Javax to Jakarta Migration | 3 | 0.3% |
+| Network & I/O API Changes | 2 | 0.2% |
+| Dependency Management | 1 | 0.1% |
+
+## 4. Detailed Changes by Category
+
+### Java Version Upgrades (484 changes)
+
+- `src/main/java/recipe/usecases/AtomicDemo.java`: 11 changes
+- `pom.xml`: 10 changes
+- `src/main/java/lambdasinaction/chap5/BuildingStreams.java`: 6 changes
+- `src/main/java/lambdasinaction/chap11/Util.java`: 5 changes
+- `src/main/java/lambdasinaction/chap11/v1/Shop.java`: 4 changes
+- `src/main/java/lambdasinaction/chap14/PatternMatching.java`: 4 changes
+- `src/main/java/lambdasinaction/dsl/Grouping.java`: 4 changes
+- `src/main/java/lambdasinaction/dsl/model/Stock.java`: 4 changes
+- `src/main/java/lambdasinaction/chap11/Quote.java`: 4 changes
+- `src/main/java/lambdasinaction/chap14/PersistentTrainJourney.java`: 4 changes
+
+*...and 107 more files*
+
+### Other Improvements (376 changes)
+
+- `src/main/java/recipe/usecases/AtomicDemo.java`: 17 changes
+- `pom.xml`: 8 changes
+- `src/main/java/lambdasinaction/chap5/BuildingStreams.java`: 7 changes
+- `src/main/java/lambdasinaction/chap11/Util.java`: 5 changes
+- `src/main/java/lambdasinaction/chap11/v1/Shop.java`: 3 changes
+- `src/main/java/lambdasinaction/chap14/PatternMatching.java`: 3 changes
+- `src/main/java/lambdasinaction/dsl/Grouping.java`: 3 changes
+- `src/main/java/lambdasinaction/dsl/model/Stock.java`: 3 changes
+- `src/main/java/lambdasinaction/chap11/Quote.java`: 3 changes
+- `src/main/java/lambdasinaction/chap14/PersistentTrainJourney.java`: 3 changes
+
+*...and 107 more files*
+
+### Concurrency API Updates (14 changes)
+
+- `src/main/java/recipe/usecases/AtomicDemo.java`: 14 changes
+
+### Build Tool Updates (8 changes)
+
+- `pom.xml`: 8 changes
+
+### Javax to Jakarta Migration (3 changes)
+
+- `pom.xml`: 3 changes
+
+### Network & I/O API Changes (2 changes)
+
+- `src/main/java/lambdasinaction/chap5/BuildingStreams.java`: 2 changes
+
+### Dependency Management (1 changes)
+
+- `pom.xml`: 1 changes
+
+## 5. Code Statistics
+
+- **Files Analyzed**: 0
+
+## 6. Change Complexity Analysis
+
+High complexity migration with extensive changes across many files. Requires thorough testing and careful review.
+
+## 7. Migration Risk Assessment
+
+**Risk Level**: HIGH
+
+Risk assessment based on migration scope and changes applied.
+
+## 8. Time & Effort Analysis
+
+Migration completed in 26 seconds with 117 files processed. Recommend thorough testing of all modified components.
+
+- **Recipe Execution Time**: 26,738 ms
+
+## 9. Business Impact
+
+This migration brings the codebase to a modern, supported version with improved performance, security updates, and access to new language features.
+
+## 10. Recommendations
+
+- Perform comprehensive testing of all modified files
+- Review and update project documentation
+- Monitor application performance post-migration
+- Update CI/CD pipelines if needed
+- Train team on new language features
+
+---
+
+*This report was automatically generated by the Code Transporter MCP Server*
