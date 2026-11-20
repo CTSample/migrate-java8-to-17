@@ -1,0 +1,66 @@
+package recipe.usecases;
+
+import javax.net.ssl.SSLSession;
+import javax.management.remote.rmi.RMIConnectorServer;
+import javax.tools.ToolProvider;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.security.cert.Certificate;
+import java.util.zip.Inflater;
+import java.util.zip.Deflater;
+import java.util.zip.ZipFile;
+import javax.security.cert.X509Certificate;
+
+public class CombinedDemo {
+
+    public static void main(String[] args) {
+        // java.util.zip.Inflater and java.util.zip.Deflater
+        Inflater inflater = new Inflater();
+        Deflater deflater = new Deflater();
+
+		//inflater.finalize();
+		//deflater.finalize();
+        // java.util.zip.ZipFile
+		
+        try (ZipFile zipFile = new ZipFile("example.zip")) {
+            // Your code here
+        } catch (Exception e) {
+			//zipFile.finalize();
+            e.printStackTrace();
+        }
+
+        // javax.net.ssl.SSLSession.getPeerCertificateChain()
+        SSLSession sslSession = null; // Get SSLSession object
+        X509Certificate[] peerCertificates = sslSession.getPeerCertificateChain();
+        // Your code to handle the peer certificates
+
+        // javax.management.remote.rmi.RMIConnectorServer.CREDENTIAL_TYPES
+        String[] credentialTypes = RMIConnectorServer.CREDENTIAL_TYPES;
+        for (String type : credentialTypes) {
+            System.out.println(type);
+        }
+
+        // java.io.FileInputStream and java.io.FileOutputStream
+        try (FileInputStream inputStream = new FileInputStream("input.txt");
+             FileOutputStream outputStream = new FileOutputStream("output.txt")) {
+            // Your code here
+        } catch (Exception e) {
+			inputStream.finalize();
+			outputStream.finalize();
+            e.printStackTrace();
+        }
+
+        // javax.tools.ToolProvider and java.lang.reflect.Modifier
+        ToolProvider toolProvider = ToolProvider.findFirst("javac").orElse(null);
+        if (toolProvider != null) {
+            System.out.println("Java Compiler found");
+        } else {
+            System.out.println("Java Compiler not found");
+        }
+        int modifiers = Modifier.PUBLIC;
+        System.out.println("Is public: " + Modifier.isPublic(modifiers));
+
+        // java.lang.invoke.ConstantBootstraps
+        // Your code using ConstantBootstraps here
+    }
+}
