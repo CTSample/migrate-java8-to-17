@@ -15,14 +15,14 @@ public class AtomicDemo {
         AtomicBoolean atomicBoolean = new AtomicBoolean(true);
         boolean expectedValue = true;
         boolean newValue = false;
-        boolean result = atomicBoolean.weakCompareAndSet(expectedValue, newValue);
+        boolean result = atomicBoolean.weakCompareAndSetPlain(expectedValue, newValue);
         System.out.println("AtomicBoolean weakCompareAndSet: " + result);
 
         // AtomicInteger
         AtomicInteger atomicInteger = new AtomicInteger(10);
         int expectedIntValue = 10;
         int newIntValue = 20;
-        boolean intResult = atomicInteger.weakCompareAndSet(expectedIntValue, newIntValue);
+        boolean intResult = atomicInteger.weakCompareAndSetPlain(expectedIntValue, newIntValue);
         System.out.println("AtomicInteger weakCompareAndSet: " + intResult);
 
         // AtomicIntegerArray
@@ -30,14 +30,14 @@ public class AtomicDemo {
         int index = 0;
         int expectedIntArrayValue = 0;
         int newIntArrayValue = 5;
-        boolean intArrayResult = atomicIntegerArray.weakCompareAndSet(index, expectedIntArrayValue, newIntArrayValue);
+        boolean intArrayResult = atomicIntegerArray.weakCompareAndSetPlain(index, expectedIntArrayValue, newIntArrayValue);
         System.out.println("AtomicIntegerArray weakCompareAndSet: " + intArrayResult);
 
         // AtomicLong
         AtomicLong atomicLong = new AtomicLong(100L);
         long expectedLongValue = 100L;
         long newLongValue = 200L;
-        boolean longResult = atomicLong.weakCompareAndSet(expectedLongValue, newLongValue);
+        boolean longResult = atomicLong.weakCompareAndSetPlain(expectedLongValue, newLongValue);
         System.out.println("AtomicLong weakCompareAndSet: " + longResult);
 
         atomicLongArrayDemo();
@@ -53,7 +53,7 @@ public class AtomicDemo {
 		int index = 0;
 		long expected = 100L;
 		long update = 1000L;
-		boolean result = atomicLongArray.weakCompareAndSet(index, expected, update);
+		boolean result = atomicLongArray.weakCompareAndSetPlain(index, expected, update);
 		System.out.println("After weakCompareAndSet: " + atomicLongArray.get(0) + ", Result: " + result);
 	}
 
@@ -62,7 +62,7 @@ public class AtomicDemo {
 		System.out.println("Before weakCompareAndSet: " + atomicReference.get());
 		String expected = "Hello";
 		String update = "World";
-		boolean result = atomicReference.weakCompareAndSet(expected, update);
+		boolean result = atomicReference.weakCompareAndSetPlain(expected, update);
 		System.out.println("After weakCompareAndSet: " + atomicReference.get() + ", Result: " + result);
 	}
 
@@ -73,7 +73,7 @@ public class AtomicDemo {
 		int index = 0;
 		String expected = "One";
 		String update = "First";
-		boolean result = atomicReferenceArray.weakCompareAndSet(index, expected, update);
+		boolean result = atomicReferenceArray.weakCompareAndSetPlain(index, expected, update);
 		System.out.println("After weakCompareAndSet: " + atomicReferenceArray.get(0) + ", Result: " + result);
 	}
 }
